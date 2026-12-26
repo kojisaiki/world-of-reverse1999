@@ -11,8 +11,15 @@ tags:
 ## 基本情報
 
 - **日本版初公開**　2024年4月18日。[BLUEPOCHの告知](https://prtimes.jp/main/html/rd/p/000000039.000123449.html)
-- **舞台**　オーストラリア。メルボルンからアリススプリングスを経て、ウルルへ向かう。
+- **現象界の年代・場所**　1991年1月ごろのオーストラリア。メルボルンからアリススプリングスを経てウルルへ向かう。
+- **客観年（RT）**　2007年ごろ（推定）。第9回と第10回のストームの間。
 - **主要人物**　[[カエンボク]](../../character/カエンボク.md)、[[ウル]](../../character/ウル.md)、[[エズラ]](../../character/エズラ.md)、[[サンド・フランネル]](../../character/サンド・フランネル.md)、[[ヴェルティ]](../../character/ヴェルティ.md)
+
+## 年代の手掛かり
+
+- **復興の準備は1991年1月。** RUG-08の情報断片に偽券の押収記録があり、1991年1月17日・19日・21日の日付が並ぶ。RUG-13で偽券を買った観客が集まり、RUG-14で開会式が行われるため、復興大会の本筋は1991年1月ごろとみられる。押収記録から開会式の開催日までは確定できない。[RUG-08の偽券記録](https://yuanaruru.com/reverse1999-wiki/story/revival-the-uluru-games/08/#a-box-of-fake-tickets) · [RUG-13](https://yuanaruru.com/reverse1999-wiki/story/revival-the-uluru-games/13/) · [RUG-14](https://yuanaruru.com/reverse1999-wiki/story/revival-the-uluru-games/14/)
+- **1884年・1900年・1938年・1942年は大会の来歴。** 写真集には1884年の競技、1900年の財団への運営移管、1938年の大会が出てくる。エズラによると、会場は1942年の戦争で所在が分からなくなった。RUG-03の1970年代末は、ラプラスがオーストラリアの菌類を調べた時期。[RUG-01](https://yuanaruru.com/reverse1999-wiki/story/revival-the-uluru-games/01/) · [RUG-03](https://yuanaruru.com/reverse1999-wiki/story/revival-the-uluru-games/03/) · [RUG-05](https://yuanaruru.com/reverse1999-wiki/story/revival-the-uluru-games/05/)
+- **客観年は2007年ごろ。** 終幕ではウルがヴェルティからアペイロン島など過去の事件を聞く。現象界の1991年という位置と合わせると、[[9回目のストーム]](../../event/storm/9回目のストーム.md)で1990年に移った後、[[10回目のストーム]](../../event/storm/10回目のストーム.md)で1920年に移る前に当たる。このプロジェクトの年表では両ストームを客観年2007年としており、復興大会も同年ごろと推定できる。[RUG-15](https://yuanaruru.com/reverse1999-wiki/story/revival-the-uluru-games/15/)
 
 ## あらすじ
 
